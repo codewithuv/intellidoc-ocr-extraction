@@ -2,7 +2,10 @@
 
 [![CI](https://github.com/codewithuv/intellidoc-ocr-extraction/actions/workflows/ci.yml/badge.svg)](https://github.com/codewithuv/intellidoc-ocr-extraction/actions/workflows/ci.yml)
 [![.NET](https://img.shields.io/badge/.NET-10.0-512BD4.svg)](https://dotnet.microsoft.com/)
+[![C#](https://img.shields.io/badge/C%23-239120.svg?logo=c-sharp&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/)
+[![Tests](https://img.shields.io/badge/tests-12%20passing-brightgreen.svg)](tests/IntelliDoc.Tests)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#-contributing)
 
 IntelliDoc is an end-to-end **Intelligent Document Processing (IDP)** system built with
 **ASP.NET Core**. It takes an image or PDF of a document (invoice, receipt, bill, etc.),
@@ -17,6 +20,27 @@ major project that can be demoed without any paid cloud services.
 > 💡 **No Tesseract language data? No problem.** IntelliDoc includes a built-in
 > *sample mode* that serves bundled OCR output, so the full pipeline and UI work
 > out-of-the-box for a demo even before you download the Tesseract `tessdata` files.
+
+> 🔬 **Related R&D:** see [**Embedding Grounding (PoC)**](https://github.com/codewithuv/embedding-grounding-poc)
+> — a companion experiment that uses text embeddings + cosine similarity to *validate*
+> whether each extracted field is actually supported by the OCR source text.
+
+---
+
+## 📑 Table of Contents
+
+- [Features](#-features)
+- [Demo / How It Works](#-demo--how-it-works)
+- [Architecture](#️-architecture)
+- [Project Structure](#-project-structure)
+- [Quick Start](#-quick-start)
+- [API Reference](#-api-reference)
+- [Running Tests](#-running-tests)
+- [Tech Stack](#-tech-stack)
+- [Roadmap](#️-roadmap--future-scope)
+- [Contributing](#-contributing)
+- [Author](#-author)
+- [License](#-license)
 
 ---
 
@@ -40,7 +64,26 @@ major project that can be demoed without any paid cloud services.
 
 ---
 
-## 🏗️ Architecture
+## � Demo / How It Works
+
+1. **Open the app** and either upload a document or click **Run Sample Demo**.
+2. The backend runs **OCR** on the file (or loads the bundled sample text).
+3. The **extraction engine** parses the raw text into structured fields.
+4. The UI displays the fields, the OCR confidence, and the full JSON response.
+
+```text
+  Upload invoice.png  ──▶  OCR  ──▶  "Invoice Number: INV-2025-00871 ..."  ──▶  Extraction
+                                                                              │
+                                                                              ▼
+     { "invoice_number": "INV-2025-00871", "total": 53100.0, "gstin": "09ABCDE1234F1Z5", ... }
+```
+
+> 📸 *Tip: add a screenshot or GIF of the running UI here once you deploy — e.g.*
+> `![IntelliDoc UI](docs/screenshot.png)` *— it makes the repo far more attractive on GitHub.*
+
+---
+
+## �🏗️ Architecture
 
 ```
         ┌──────────────┐     ┌────────────────────┐     ┌──────────────────┐
@@ -185,9 +228,32 @@ dotnet test
 
 ---
 
+## 🤝 Contributing
+
+Contributions are welcome! To propose a change:
+
+1. **Fork** the repository and create a feature branch:
+   ```bash
+   git checkout -b feature/my-improvement
+   ```
+2. Make your changes and ensure the build and tests pass:
+   ```bash
+   dotnet build && dotnet test
+   ```
+3. **Commit** with a clear message and **open a Pull Request** describing your change.
+
+For larger features, please open an issue first to discuss the approach.
+
+---
+
 ## 👤 Author
 
-**Utkarsh Gupta** — [GitHub](https://github.com/codewithuv) · [LinkedIn](https://www.linkedin.com/in/utkarsh-gupta-2005oct10/)
+**Utkarsh Gupta**
+
+- GitHub: [@codewithuv](https://github.com/codewithuv)
+- LinkedIn: [Utkarsh Gupta](https://www.linkedin.com/in/utkarsh-gupta-2005oct10/)
+
+---
 
 ## 📄 License
 
