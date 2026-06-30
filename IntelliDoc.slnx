@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/IntelliDoc.Api/IntelliDoc.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/IntelliDoc.Tests/IntelliDoc.Tests.csproj" />
+  </Folder>
+</Solution>

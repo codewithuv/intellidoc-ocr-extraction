@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IntelliDoc — Intelligent OCR &amp; Document Extraction</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">📄</span>
+      <div>
+        <h1>IntelliDoc</h1>
+        <p>Intelligent OCR &amp; Document Data Extraction · ASP.NET Core</p>
+      </div>
+    </div>
+    <a class="gh" href="https://github.com/codewithuv/intellidoc-ocr-extraction" target="_blank" rel="noopener">View on GitHub</a>
+  </header>
+
+  <main class="container">
+    <section class="panel upload-panel">
+      <h2>1. Upload a document</h2>
+      <p class="hint">Supported: PNG, JPG, PDF, or TXT. Drag &amp; drop or browse.</p>
+
+      <div id="dropzone" class="dropzone">
+        <input type="file" id="fileInput" accept=".png,.jpg,.jpeg,.bmp,.tiff,.pdf,.txt" hidden />
+        <div class="dropzone-inner">
+          <span class="dz-icon">⬆️</span>
+          <p><strong>Drop your file here</strong> or <button type="button" id="browseBtn" class="link-btn">browse</button></p>
+          <p id="fileName" class="file-name"></p>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="extractBtn" class="btn primary" disabled>Extract Data</button>
+        <button id="sampleBtn" class="btn ghost">Run Sample Demo</button>
+      </div>
+
+      <div id="status" class="status"></div>
+    </section>
+
+    <section class="panel result-panel">
+      <h2>2. Extracted fields</h2>
+      <div id="fields" class="fields empty">No data yet. Upload a document or run the sample demo.</div>
+
+      <details class="raw">
+        <summary>Raw OCR text &amp; full JSON</summary>
+        <h3>OCR Text</h3>
+        <pre id="ocrText" class="code"></pre>
+        <h3>Full JSON Response</h3>
+        <pre id="jsonOut" class="code"></pre>
+      </details>
+    </section>
+  </main>
+
+  <footer class="footer">
+    Built by <a href="https://github.com/codewithuv" target="_blank" rel="noopener">Utkarsh Gupta</a> · MIT License
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

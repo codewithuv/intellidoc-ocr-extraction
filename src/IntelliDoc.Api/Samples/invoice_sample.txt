@@ -1,0 +1,29 @@
+ACME TECHNOLOGIES PVT LTD
+Plot 14, Sector 62, Noida, Uttar Pradesh - 201309
+GSTIN: 09ABCDE1234F1Z5    PAN: ABCDE1234F
+Phone: +91 9876543210    Email: billing@acmetech.in
+
+TAX INVOICE
+
+Invoice Number: INV-2025-00871
+Invoice Date: 14/05/2025
+Due Date: 28/05/2025
+
+Bill To:
+Globex Solutions
+22 MG Road, Bengaluru, Karnataka - 560001
+
+Description                      Qty     Rate        Amount
+Cloud Consulting Services         30     1000.00     30000.00
+Azure Setup & Migration            1    10000.00     10000.00
+Support Retainer (Monthly)         1     5000.00      5000.00
+
+                              Subtotal:              45000.00
+                              CGST (9%):              4050.00
+                              SGST (9%):              4050.00
+                              Total:                 53100.00
+
+Amount in words: Fifty Three Thousand One Hundred Rupees Only
+
+Payment Terms: Net 14 days
+Thank you for your business!

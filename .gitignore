@@ -1,0 +1,31 @@
+## .NET build artifacts
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.user
+*.suo
+*.userprefs
+
+## Rider / VS
+.vs/
+.idea/
+
+## Test results / coverage
+[Tt]est[Rr]esult*/
+*.coverage
+*.coveragexml
+coverage/
+
+## OCR language data (download separately, can be large)
+tessdata/
+
+## Uploads / logs
+uploads/
+*.log
+
+## OS
+.DS_Store
+Thumbs.db
